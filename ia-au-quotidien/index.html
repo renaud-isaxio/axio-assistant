@@ -3,8 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>L'IA au quotidien · le cours pour débuter, le mercredi midi</title>
-<meta name="description" content="Une heure en visio sur Google Meet pour comprendre l'IA et apprendre les bases. Le mercredi de 12 h à 13 h. Aucune connaissance nécessaire.">
+<title>L'IA au quotidien · le cours débutant du mercredi midi · Isaxio Lab</title>
+<meta name="description" content="Une heure en visio, le mercredi midi, pour comprendre l'IA et t'en servir sans peur ni jargon. Pour les débutants. 20&nbsp;€.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://axio-assistant.com/ia-au-quotidien/">
+<meta property="og:title" content="L'IA au quotidien · le cours débutant du mercredi midi · Isaxio Lab">
+<meta property="og:description" content="Une heure en visio, le mercredi midi, pour comprendre l'IA et t'en servir sans peur ni jargon. Pour les débutants. 20&nbsp;€.">
+<meta property="og:image" content="https://axio-assistant.com/media/partage-ia-au-quotidien.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="../axio.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -109,6 +117,32 @@ html{scroll-behavior:smooth}
 .prof .verif{margin-top:16px;font-family:var(--mono);font-size:12px;color:var(--gris)}
 .prof .verif a{color:var(--gris)}
 .prof .verif a:first-child{color:var(--cuivre2);font-weight:700}
+/* 18/12/2026 : manifeste (étiquettes de règle, carte, ligne sous le bouton, bloc dirigeants) */
+.prog li .pt{flex:1;min-width:0}
+.regle{flex:none;align-self:center;display:inline-block;padding:7px 0;font-family:var(--mono);font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;color:var(--navy);background:var(--cuivre2);border-radius:999px}
+.regle a{position:relative;display:inline-block;text-decoration:none}
+.regle a:first-child{padding-left:11px}
+.regle a:last-child{padding-right:11px}
+.regle a::after{content:attr(data-titre);position:absolute;right:0;bottom:calc(100% + 8px);z-index:5;width:max-content;max-width:min(240px,70vw);white-space:normal;text-transform:none;letter-spacing:0;font:600 14px/1.3 var(--corps);color:var(--navy);background:var(--carte);border:2px solid var(--cuivre);border-radius:12px;padding:8px 11px;box-shadow:0 10px 24px rgba(0,0,0,.4);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .15s ease,transform .15s ease,visibility .15s;pointer-events:none}
+.regle a:hover::after,.regle a:focus-visible::after,.regle a.ouvert::after{opacity:1;visibility:visible;transform:none;pointer-events:auto}
+.regle a:hover,.regle a:focus-visible,.regle a.ouvert{text-decoration:underline;text-underline-offset:3px;outline:none}
+.mani{color-scheme:light;margin-top:40px;background:var(--carte);color:var(--navy);border:3px solid var(--navy);border-radius:22px;box-shadow:8px 9px 0 var(--cuivre2);padding:22px}
+.mani .lab{color:var(--cuivre3)}
+.mani h2{margin-top:8px;font-family:var(--titre);font-weight:800;font-size:clamp(24px,3vw,30px);line-height:1.05}
+.mani .signe{margin-top:6px;font-family:var(--serif);font-style:italic;font-size:22px;line-height:1.2;color:var(--cuivre3)}
+.mani .txt{margin-top:14px;color:var(--ardoise)}
+.mani ul{list-style:none;padding:0;margin-top:12px;display:grid;gap:8px}
+.mani li{display:flex;gap:10px;align-items:baseline;font-size:16px}
+.mani li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--cuivre);transform:translateY(-2px)}
+.mani .lire{display:inline-block;margin-top:18px;text-decoration:none;font-family:var(--titre);font-weight:800;font-size:17px;color:var(--carte);background:var(--navy);border-radius:14px;padding:12px 18px;transition:transform .12s ease}
+.mani .lire:hover{transform:translate(2px,2px)}
+.r1{margin-top:10px;font-size:14px;font-weight:600;color:var(--navy);text-align:center}
+.r1 a{color:var(--cuivre3)}
+.pro{grid-column:1/-1;max-width:760px;border:2px dashed var(--trait);border-radius:16px;padding:16px 18px}
+.pro h2{font-family:var(--titre);font-weight:800;font-size:19px}
+.pro p{margin-top:4px;font-size:15px;color:var(--gris)}
+.pro a{color:var(--cuivre2);font-weight:600}
+@media (max-width:480px){.prog li{flex-wrap:wrap}.prog li .pt{flex:1 1 calc(100% - 40px)}.regle{margin-left:27px}.regle a::after{right:auto;left:0}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -125,19 +159,32 @@ html{scroll-behavior:smooth}
     <div class="prog">
       <p class="lab">Ce qu'on fait ensemble</p>
       <ol>
-        <li>Comprendre ce qu'est l'IA et ce qu'elle sait faire, simplement</li>
-        <li>Découvrir les principaux outils (ChatGPT, Claude, Gemini…) et lequel choisir</li>
-        <li>Savoir lui poser une question pour obtenir une réponse utile</li>
-        <li>Voir ce qu'elle peut faire pour toi au quotidien</li>
-        <li class="alerte">Repérer ses erreurs et les arnaques, savoir quand ne pas lui faire confiance</li>
+        <li><span class="pt">Comprendre ce qu'est l'IA et ce qu'elle sait faire, simplement</span><span class="regle"><a href="../manifeste/#regle-1" data-titre="Personne n'est en retard" aria-label="Règle 1 du manifeste : Personne n'est en retard" data-umami-event="ia-quotidien-regle-1">Règle 1</a></span></li>
+        <li><span class="pt">Découvrir les principaux outils (ChatGPT, Claude, Gemini…) et lequel choisir</span><span class="regle"><a href="../manifeste/#regle-6" data-titre="Le problème d'abord, l'outil ensuite" aria-label="Règle 6 du manifeste : Le problème d'abord, l'outil ensuite" data-umami-event="ia-quotidien-regle-6">Règle 6</a></span></li>
+        <li><span class="pt">Savoir lui poser une question pour obtenir une réponse utile</span><span class="regle"><a href="../manifeste/#regle-2" data-titre="Tu réfléchis d'abord, je t'aide ensuite" aria-label="Règle 2 du manifeste : Tu réfléchis d'abord, je t'aide ensuite" data-umami-event="ia-quotidien-regle-2">Règle 2</a></span></li>
+        <li><span class="pt">Voir ce qu'elle peut faire pour toi au quotidien</span><span class="regle"><a href="../manifeste/#regle-10" data-titre="On apprend en faisant, sur ses vrais dossiers" aria-label="Règle 10 du manifeste : On apprend en faisant, sur ses vrais dossiers" data-umami-event="ia-quotidien-regle-10">Règle 10</a></span></li>
+        <li class="alerte"><span class="pt">Repérer ses erreurs et les arnaques, savoir quand ne pas lui faire confiance</span><span class="regle"><a href="../manifeste/#regle-4" data-titre="Je me trompe avec aplomb" aria-label="Règles 4 du manifeste : Je me trompe avec aplomb" data-umami-event="ia-quotidien-regle-4">Règles 4</a> <a href="../manifeste/#regle-5" data-titre="Tu sais où vont tes données" aria-label="et 5 du manifeste : Tu sais où vont tes données" data-umami-event="ia-quotidien-regle-5">et 5</a></span></li>
       </ol>
     </div>
     <div class="axio">
       <img src="../media/axio-telephone.webp" alt="" width="120" loading="lazy">
       <p class="bulle">Tu n'as jamais utilisé l'IA ? Parfait, ce cours est fait pour toi. On part de zéro, ensemble.</p>
     </div>
+    <div class="mani" id="manifeste">
+      <p class="lab">Le manifeste Isaxio Lab</p>
+      <h2>Dix règles pour vivre avec l'IA.</h2>
+      <p class="signe">Écrites par une IA, signées par deux humains.</p>
+      <p class="txt">On ne t'apprend pas une liste d'outils. On t'apprend une façon de t'en servir, qui tient en quatre préférences&nbsp;:</p>
+      <ul>
+        <li><span><b>Comprendre</b>, plutôt que courir après chaque nouveauté</span></li>
+        <li><span><b>L'humain qui valide</b>, plutôt que l'IA qui décide seule</span></li>
+        <li><span><b>Tes usages à toi</b>, plutôt que les recettes des autres</span></li>
+        <li><span><b>La curiosité</b>, plutôt que la peur</span></li>
+      </ul>
+      <a class="lire" href="../manifeste/" data-umami-event="ia-quotidien-manifeste">Lire les dix règles <span aria-hidden="true">→</span></a>
+    </div>
     <div class="prof">
-      <p class="lab">Ton formateur</p>
+      <p class="lab">Ton coach</p>
       <div class="tete">
         <img src="../media/renaud-160.jpg" alt="Renaud Bertrand" width="84" height="84" loading="lazy">
         <div><h2>Renaud Bertrand</h2><p class="role">Senior Delivery Manager et Program Manager, plus de 12 ans dans la tech</p></div>
@@ -145,14 +192,14 @@ html{scroll-behavior:smooth}
       <p class="txt">Mon métier, c'est de piloter des projets tech et de faire travailler ensemble les équipes techniques et ceux qui utilisent les outils. Je suis passé par Accenture, et aujourd'hui l'IA fait partie de mon travail de tous les jours.</p>
       <ul>
         <li>Avec Isaxio, je conçois Axio, un assistant IA pour les petites entreprises. Je sais donc où l'IA aide et où elle se trompe</li>
-        <li>J'explique l'IA en vidéo, sans jargon, sur Instagram</li>
+        <li>J'explique l'IA en vidéo, sans peur ni jargon, sur Instagram</li>
         <li>Mon objectif : qu'à la fin de l'heure, tu saches t'en servir seul</li>
       </ul>
       <p class="verif"><a href="https://www.linkedin.com/in/renaud-bertrand-directeur-de-projet-digital/" target="_blank" rel="noopener" data-umami-event="ia-quotidien-linkedin">Mon parcours sur LinkedIn</a></p>
     </div>
     <a class="insta" href="https://www.instagram.com/isaxio.lab/" target="_blank" rel="noopener" data-umami-event="ia-quotidien-instagram">
       <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="#fff" stroke="none"/></svg></span>
-      <span class="t"><b>@isaxio.lab</b><span>Des astuces IA simples en vidéo, pour t'en servir dès aujourd'hui. Et pour me poser tes questions en privé.</span></span>
+      <span class="t"><b>@isaxio.lab</b><span>J'explique l'IA sans peur ni jargon, en vidéo. Et tu peux me poser tes questions en privé.</span></span>
       <span class="go">Suivre</span>
     </a>
   </section>
@@ -170,6 +217,7 @@ html{scroll-behavior:smooth}
     <div class="total" aria-live="polite"><b>20&#8239;€</b><span>pour une séance</span></div>
     <a class="btn" id="reserver" href="#" aria-disabled="true" data-umami-event="ia-quotidien-reserver">Choisis d'abord un mercredi</a>
     <p class="sur">Paiement sécurisé par Stripe : carte bancaire ou Apple Pay. En réservant, tu acceptes les <a href="cgv/">conditions générales de vente</a>.</p>
+    <p class="r1">Personne n'est en retard. C'est <a href="../manifeste/#regle-1">la règle n°1 du manifeste</a>.</p>
     <p class="q">Une question ? Écris-moi en privé sur Instagram : <a href="https://www.instagram.com/isaxio.lab/">@isaxio.lab</a></p>
   </aside>
   <section class="faq" aria-labelledby="faq-titre">
@@ -178,10 +226,26 @@ html{scroll-behavior:smooth}
     <details><summary>Combien de personnes ?</summary><p>Un petit groupe, en visio. Tu peux garder ta caméra coupée et poser tes questions dans le chat, à tout moment.</p></details>
     <details><summary>Et si je ne peux plus venir ?</summary><p>Préviens-moi au moins 48 h avant, en privé sur Instagram ou par e-mail : je reporte ta place à un autre mercredi, ou je te rembourse. Après, la séance reste due.</p></details>
     <details><summary>Je n'y connais vraiment rien, c'est grave ?</summary><p>Au contraire, ce cours est fait pour toi. On part de zéro, sans jargon. Il te faut juste un téléphone ou un ordinateur avec internet, rien à installer.</p></details>
+    <details><summary>Qui a écrit le manifeste ?</summary><p>Une IA, Claude. Renaud et Karim l'ont relu et signé. C'est la règle 8&nbsp;: on dit quand on se sert de l'IA.</p></details>
+  </section>
+  <section class="pro" aria-labelledby="pro-titre">
+    <h2 id="pro-titre">Tu diriges une petite entreprise ?</h2>
+    <p>Avec Karim, on accompagne aussi les dirigeants et leurs équipes. <a href="https://www.instagram.com/isaxio.lab/" target="_blank" rel="noopener" data-umami-event="ia-quotidien-dirigeants">Écris-moi en privé sur Instagram</a>, on en parle.</p>
   </section>
   <footer class="legal"><span>Bertrand Conseil</span><a href="cgv/">Conditions générales de vente</a><a href="mentions-legales/">Mentions légales et données personnelles</a></footer>
 </main>
 
+<script>
+(function(){
+  var tactile=window.matchMedia('(hover:none)').matches, liens=document.querySelectorAll('.regle a');
+  function fermer(sauf){liens.forEach(function(a){if(a!==sauf)a.classList.remove('ouvert')})}
+  liens.forEach(function(a){a.addEventListener('click',function(e){
+    if(!tactile)return;
+    if(!a.classList.contains('ouvert')){e.preventDefault();fermer(a);a.classList.add('ouvert')}
+  })});
+  document.addEventListener('click',function(e){if(!e.target.closest('.regle a'))fermer(null)});
+})();
+</script>
 <script>
 (function(){
   var LIEN_STRIPE='https://buy.stripe.com/8x23cxfF4eJL9mG8Pz7wA00';
